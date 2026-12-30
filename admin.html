@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<!-- 'unsafe-eval' lets admin.js read content.js. Only this site's own scripts can run. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-eval'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' blob:; connect-src https://api.github.com; form-action 'none'; base-uri 'none'">
+<title>Admin</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<main class="admin">
+  <a href="index.html">Back to the site</a>
+
+  <form id="login">
+    <h1>Admin login</h1>
+    <label>GitHub username<input id="user" autocomplete="username" value="Isaa6667" required></label>
+    <label>Access token<input id="token" type="password" autocomplete="current-password" required></label>
+    <button class="button">Log in</button>
+    <details>
+      <summary>How do I get a token?</summary>
+      <ol>
+        <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub's new token page</a> while signed in.</li>
+        <li>Give it a name and an expiry date.</li>
+        <li>Under Repository access, choose Only select repositories, then experiencepage.</li>
+        <li>Under Permissions, add Contents and set it to Read and write.</li>
+        <li>Generate the token, copy it and paste it here. Your browser can save it like a password.</li>
+      </ol>
+      <p>Treat the token like a password and don't share it.</p>
+    </details>
+  </form>
+
+  <p id="status" role="status"></p>
+
+  <form id="editor" hidden>
+    <h1>Edit your site</h1>
+    <div id="fields"></div>
+    <div class="save-bar">
+      <button class="button" id="save">Save changes</button>
+      <button type="button" id="logout">Log out</button>
+    </div>
+  </form>
+</main>
+<script src="admin.js"></script>
+</body>
+</html>

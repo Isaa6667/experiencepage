@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My experience | Roblox developer</title>
+<meta name="description" content="Roblox scripting, building and modelling, plus Discord bots, web interfaces and complex web apps.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="studio">
+<!-- To change text, pictures and links, edit content.js -->
+<p id="problem" hidden>content.js has a typo, so the page can't load. Check the last line you changed for a missing comma or quote mark.</p>
+
+<header>
+  <a class="name" href="#home"></a>
+  <nav id="tabs" aria-label="Main"></nav>
+  <button id="play" type="button"><svg viewBox="0 0 16 16" aria-hidden="true"><path/></svg><span>Play</span></button>
+</header>
+
+<main id="view" tabindex="-1"></main>
+
+<section class="panel" id="explorer" aria-label="Explorer">
+  <h2>Explorer</h2>
+  <input id="filter" type="search" placeholder="Filter" aria-label="Filter Explorer">
+  <ul id="tree"></ul>
+</section>
+<section class="panel" id="properties" aria-label="Properties">
+  <h2>Properties</h2>
+  <dl id="props"></dl>
+</section>
+
+<footer>
+  <span id="output" role="status"></span>
+  <a href="admin.html">Admin login</a>
+</footer>
+
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
